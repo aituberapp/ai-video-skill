@@ -537,6 +537,7 @@ Publishes a completed video to one or more connected social media channels (YouT
 | channels[].isAiGenerated | boolean | No | Label video as AI-generated on TikTok. Default: true. |
 | channels[].instagramPlacement | `reels` \| `stories` \| `timeline` | No | Instagram: where to post. Default: "reels". |
 | channels[].shareToFeed | boolean | No | Instagram: also share Reel to feed. Default: true. |
+| allowRepeat | boolean | No | Post the video again to a channel that already has it. Default: false. Without it, a channel where this video went live, was sent, or is scheduled within 24 hours returns 409 CONFLICT and nothing is posted. |
 
 ### GET /publications/{publicationId}
 
