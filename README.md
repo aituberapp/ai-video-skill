@@ -9,7 +9,7 @@ Add AI video creation and publishing capabilities to Claude Code, Cursor, OpenCl
 When you install this skill, your AI agent gains knowledge of the full AITuber video creation pipeline:
 
 - **Pick a voice** from 1,300+ AI voices (filter by gender, accent, age, language)
-- **Generate videos** from a script or idea with AI narration, visuals, and captions
+- **Generate videos** from a script or idea: AI narration with visuals and captions, dramas where people on screen talk, or no voice at all
 - **Choose visual styles** from 27+ options (photorealistic, anime, cinematic, 3D Pixar, and more)
 - **Use templates** like skeleton (X-ray viral format) and character-driven stories
 - **List connected channels** and publish or schedule completed videos
